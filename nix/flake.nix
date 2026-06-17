@@ -14,6 +14,7 @@
   };
   outputs = {
   nixpkgs,
+  disko,
   home-manager,
   nix-darwin,
   nix-openclaw,

@@ -180,6 +180,7 @@ outputs = {
 *** DONE Options
 #+begin_src nix :noweb-ref flake-outputs-options
 nixpkgs,
+disko,
 home-manager,
 nix-darwin,
 nix-openclaw,
